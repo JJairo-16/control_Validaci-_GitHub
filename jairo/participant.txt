@@ -1,0 +1,4 @@
+nom: Jairo
+edad: 18
+estudis: DAM
+professió: -

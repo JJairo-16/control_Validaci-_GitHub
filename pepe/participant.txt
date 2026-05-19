@@ -1,0 +1,4 @@
+nom: pepe
+edad: 17
+estudis: SMX
+professió: -

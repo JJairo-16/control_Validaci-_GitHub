@@ -1,0 +1,4 @@
+nom: Paco
+edad: 18
+estudis: -
+professió: no penco :v
