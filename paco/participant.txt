@@ -2,3 +2,8 @@ nom: Paco
 edad: 18
 estudis: -
 professió: no penco :v
+
+altres treballs: dormir
+eines utilitzades: -
+
+---

@@ -2,3 +2,8 @@ nom: pepe
 edad: 17
 estudis: SMX
 professió: -
+
+altres treballs: tasques del cicle
+eines utilitzades: VirtualBox, VSCode
+
+---

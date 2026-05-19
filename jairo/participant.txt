@@ -2,3 +2,8 @@ nom: Jairo
 edad: 18
 estudis: DAM
 professió: -
+
+altres treballs: llibreríes i motors de java
+eines utilitzades: sí
+
+---
